@@ -1,0 +1,18 @@
+[
+    {
+        "ticket_id": "HD-003",
+        "requester_name": "charmi",
+        "issue_description": "not connecting to the network",
+        "category": "network",
+        "priority": "Low",
+        "status": "Open"
+    },
+    {
+        "ticket_id": "HD-004",
+        "requester_name": "hemanth",
+        "issue_description": "unable to login",
+        "category": "software issue",
+        "priority": "High",
+        "status": "Resolved"
+    }
+]
