@@ -1,0 +1,35 @@
+Ticket_ID,Customer_Name,Issue_Description,Category,Priority,Status,Assigned_Engineer,Created_Date,Resolved_Date,Resolution_Time_Hours,Department,Resolution_Status,Ticket_Age_Days,Resolution_Time_Category,Created_Month
+HD-004,Charmi,System running slowly,Software,High,Open,Prakash,2026-05-23,,,Finance,Pending,197,Not Resolved,2026-05
+HD-005,Lavanya Reddy,System running slowly,Network,High,Open,Nandini,2026-06-22,,,Marketing,Pending,167,Not Resolved,2026-06
+HD-006,Joyce,Network connectivity issue,Network,Critical,Open,Unassigned,2026-05-16,,,Marketing,Pending,204,Not Resolved,2026-05
+HD-008,Sairam,Printer not working,Access,High,Open,Prakash,2026-04-30,,,It,Pending,220,Not Resolved,2026-04
+HD-012,Poojitha,Network connectivity issue,Access,Critical,In Progress,Prakash,2026-06-11,,,It,Pending,178,Not Resolved,2026-06
+HD-013,Joyce,Password reset request,Software,Critical,In Progress,Unassigned,2026-03-13,,,Sales,Pending,268,Not Resolved,2026-03
+HD-015,Poojitha,System running slowly,Network,Critical,In Progress,Kumari,2026-03-20,,,Marketing,Pending,261,Not Resolved,2026-03
+HD-021,Charmi,Network connectivity issue,Hardware,High,In Progress,Heshritha,2026-09-30,,,Marketing,Pending,67,Not Resolved,2026-09
+HD-022,AnkamaRao,Unable to login to account,Software,Critical,In Progress,Nandini,2026-08-05,,,Sales,Pending,123,Not Resolved,2026-08
+HD-025,Pattewar Ajay,Laptop not starting,Hardware,High,Open,Kumari,2026-02-04,,,Finance,Pending,305,Not Resolved,2026-02
+HD-027,Lavanya Reddy,System running slowly,Software,Critical,Open,Kumari,2026-04-08,,,Sales,Pending,242,Not Resolved,2026-04
+HD-033,Yaswanth Rao,Password reset request,Network,High,Open,Remma Sree,2026-04-22,,,Hr,Pending,228,Not Resolved,2026-04
+HD-036,Yaswanth Rao,Laptop not starting,Access,High,Open,Nandini,2026-10-24,,,Finance,Pending,43,Not Resolved,2026-10
+HD-037,Hemanth,System running slowly,Hardware,High,In Progress,Kumari,2026-06-10,,,It,Pending,179,Not Resolved,2026-06
+HD-041,Joyce,Password reset request,Hardware,High,Open,Nandini,2026-03-01,,,Marketing,Pending,280,Not Resolved,2026-03
+HD-045,Sairam,Software installation required,Network,High,In Progress,Nandini,2026-07-09,,,Hr,Pending,150,Not Resolved,2026-07
+HD-046,Poojitha,Unable to login to account,Network,High,In Progress,Heshritha,2026-07-03,,,Sales,Pending,156,Not Resolved,2026-07
+HD-047,Chandrakala Rao,Software installation required,Hardware,Critical,In Progress,Remma Sree,2026-11-14,,,Finance,Pending,22,Not Resolved,2026-11
+HD-060,Sai Krishna,System running slowly,Hardware,Critical,Open,Kumari,2026-11-09,,,Sales,Pending,27,Not Resolved,2026-11
+HD-061,Poojitha,Wi-Fi not connecting,Network,Critical,In Progress,Prakash,2026-05-05,,,Finance,Pending,215,Not Resolved,2026-05
+HD-069,Sai Krishna,Unable to login to account,Software,Critical,In Progress,Kumari,2026-10-07,,,Hr,Pending,60,Not Resolved,2026-10
+HD-075,Sai Krishna,Laptop not starting,Hardware,Critical,In Progress,Nandini,2026-05-03,,,It,Pending,217,Not Resolved,2026-05
+HD-078,Yaswanth Rao,Wi-Fi not connecting,Software,Critical,Open,Nandini,2026-11-04,,,Hr,Pending,32,Not Resolved,2026-11
+HD-080,Sairam,Software installation required,Software,Critical,In Progress,Kumari,2026-08-24,,,Sales,Pending,104,Not Resolved,2026-08
+HD-088,Chandrakala Rao,Unable to login to account,Access,High,In Progress,Heshritha,2026-03-03,,,Marketing,Pending,278,Not Resolved,2026-03
+HD-090,Hemanth,Wi-Fi not connecting,Network,High,In Progress,Prakash,2026-01-08,,,Operations,Pending,332,Not Resolved,2026-01
+HD-091,Ojashwini Shetty,Application crashing,Software,Critical,Open,Kumari,2026-09-09,,,Sales,Pending,88,Not Resolved,2026-09
+HD-097,Charmi,Wi-Fi not connecting,Access,Critical,Open,Heshritha,2026-03-30,,,Sales,Pending,251,Not Resolved,2026-03
+HD-098,Chandrakala Rao,Printer not working,Software,Critical,Open,Remma Sree,2026-05-30,,,Operations,Pending,190,Not Resolved,2026-05
+HD-100,Charmi,Printer not working,Software,Critical,Open,Remma Sree,2026-02-06,,,Sales,Pending,303,Not Resolved,2026-02
+HD-107,Sairam,Password reset request,Network,Critical,Open,Kumari,2026-06-15,,,Hr,Pending,174,Not Resolved,2026-06
+HD-111,Poojitha,Software installation required,Access,High,Open,Heshritha,2026-08-25,,,Operations,Pending,103,Not Resolved,2026-08
+HD-113,Lavanya Reddy,Printer not working,Access,High,In Progress,Heshritha,2026-11-03,,,It,Pending,33,Not Resolved,2026-11
+HD-120,Yaswanth Rao,Laptop not starting,Hardware,High,Open,Prakash,2026-09-07,,,Operations,Pending,90,Not Resolved,2026-09

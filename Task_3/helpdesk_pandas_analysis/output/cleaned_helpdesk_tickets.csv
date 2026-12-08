@@ -1,0 +1,121 @@
+Ticket_ID,Customer_Name,Issue_Description,Category,Priority,Status,Assigned_Engineer,Created_Date,Resolved_Date,Resolution_Time_Hours,Department
+HD-001,Ojashwini Shetty,Printer not working,Hardware,Medium,Open,Prakash,2026-11-24,,,Operations
+HD-002,Yaswanth Rao,System running slowly,Network,Low,Open,Remma Sree,2026-02-22,,,Finance
+HD-003,AnkamaRao,Unable to login to account,Access,Medium,Open,Kumari,2026-04-30,,,Marketing
+HD-004,Charmi,System running slowly,Software,High,Open,Prakash,2026-05-23,,,Finance
+HD-005,Lavanya Reddy,System running slowly,Network,High,Open,Nandini,2026-06-22,,,Marketing
+HD-006,Joyce,Network connectivity issue,Network,Critical,Open,Unassigned,2026-05-16,,,Marketing
+HD-007,Joyce,Laptop not starting,Network,Medium,Resolved,Nandini,2026-05-31,2026-06-01 01:00:00,25.0,Hr
+HD-008,Sairam,Printer not working,Access,High,Open,Prakash,2026-04-30,,,It
+HD-009,Poojitha,Printer not working,Network,Medium,In Progress,Heshritha,2026-07-01,,,Operations
+HD-010,Sai Krishna,System running slowly,Software,Medium,In Progress,Nandini,2026-05-06,,,Hr
+HD-011,Pattewar Ajay,System running slowly,Software,Low,Open,Prakash,2026-04-28,,,Marketing
+HD-012,Poojitha,Network connectivity issue,Access,Critical,In Progress,Prakash,2026-06-11,,,It
+HD-013,Joyce,Password reset request,Software,Critical,In Progress,Unassigned,2026-03-13,,,Sales
+HD-014,Charmi,Password reset request,Access,Low,In Progress,Remma Sree,2026-07-05,,,Hr
+HD-015,Poojitha,System running slowly,Network,Critical,In Progress,Kumari,2026-03-20,,,Marketing
+HD-016,Ojashwini Shetty,Laptop not starting,Software,High,Resolved,Remma Sree,2026-08-28,2026-08-30 23:00:00,71.0,It
+HD-017,Sai Krishna,Wi-Fi not connecting,Software,Medium,In Progress,Heshritha,2026-08-11,,,Hr
+HD-018,Yaswanth Rao,Unable to login to account,Hardware,High,Resolved,Prakash,2026-11-17,2026-11-19 17:00:00,65.0,Marketing
+HD-019,Yaswanth Rao,Email access problem,Access,Low,Open,Remma Sree,2026-09-29,,,It
+HD-020,Ojashwini Shetty,Unable to login to account,Network,Low,In Progress,Kumari,2026-06-07,,,Hr
+HD-021,Charmi,Network connectivity issue,Hardware,High,In Progress,Heshritha,2026-09-30,,,Marketing
+HD-022,AnkamaRao,Unable to login to account,Software,Critical,In Progress,Nandini,2026-08-05,,,Sales
+HD-023,Chandrakala Rao,Unable to login to account,Network,High,Closed,Remma Sree,2026-09-22,2026-09-22 16:00:00,16.0,Marketing
+HD-024,Yaswanth Rao,Unable to login to account,Network,Low,In Progress,Remma Sree,2026-10-11,,,Finance
+HD-025,Pattewar Ajay,Laptop not starting,Hardware,High,Open,Kumari,2026-02-04,,,Finance
+HD-026,Joyce,Application crashing,Access,Medium,Open,Kumari,2026-10-04,,,Sales
+HD-027,Lavanya Reddy,System running slowly,Software,Critical,Open,Kumari,2026-04-08,,,Sales
+HD-028,Ojashwini Shetty,System running slowly,Software,Low,Open,Prakash,2026-01-28,,,Finance
+HD-029,Sairam,Software installation required,Software,Critical,Closed,Prakash,2026-04-08,2026-04-08 18:00:00,18.0,Hr
+HD-030,Ojashwini Shetty,Password reset request,Network,Low,Open,Prakash,2026-08-15,,,Finance
+HD-031,Chandrakala Rao,System running slowly,Network,Medium,Open,Kumari,2026-07-28,2026-07-30 14:00:00,62.0,Hr
+HD-032,Hemanth,System running slowly,Access,Medium,Resolved,Prakash,2026-07-19,2026-07-21 11:00:00,59.0,It
+HD-033,Yaswanth Rao,Password reset request,Network,High,Open,Remma Sree,2026-04-22,,,Hr
+HD-034,AnkamaRao,Software installation required,Network,Low,Closed,Prakash,2026-10-27,2026-10-29 17:00:00,65.0,Hr
+HD-035,Poojitha,Unable to login to account,Access,Low,Open,Heshritha,2026-11-01,,,Finance
+HD-036,Yaswanth Rao,Laptop not starting,Access,High,Open,Nandini,2026-10-24,,,Finance
+HD-037,Hemanth,System running slowly,Hardware,High,In Progress,Kumari,2026-06-10,,,It
+HD-038,Sai Krishna,Application crashing,Network,Low,Open,Heshritha,2026-02-07,,,Finance
+HD-039,Pattewar Ajay,Laptop not starting,Hardware,High,Resolved,Nandini,2026-09-17,2026-09-17 17:00:00,17.0,Finance
+HD-040,Ojashwini Shetty,Password reset request,Software,Low,Resolved,Prakash,2026-08-13,2026-08-15 20:00:00,68.0,It
+HD-041,Joyce,Password reset request,Hardware,High,Open,Nandini,2026-03-01,,,Marketing
+HD-042,Poojitha,Printer not working,Access,High,Resolved,Remma Sree,2026-04-18,2026-04-19 03:00:00,27.0,Hr
+HD-043,Ojashwini Shetty,Wi-Fi not connecting,Software,Medium,Closed,Nandini,2026-11-21,2026-11-22 12:00:00,36.0,Finance
+HD-044,Ojashwini Shetty,Laptop not starting,Network,Medium,Closed,Heshritha,2026-08-15,2026-08-18 00:00:00,72.0,Hr
+HD-045,Sairam,Software installation required,Network,High,In Progress,Nandini,2026-07-09,,,Hr
+HD-046,Poojitha,Unable to login to account,Network,High,In Progress,Heshritha,2026-07-03,,,Sales
+HD-047,Chandrakala Rao,Software installation required,Hardware,Critical,In Progress,Remma Sree,2026-11-14,,,Finance
+HD-048,Hemanth,Software installation required,Network,Critical,Closed,Remma Sree,2026-06-20,2026-06-21 08:00:00,32.0,Sales
+HD-049,Sai Krishna,Email access problem,Software,Medium,In Progress,Prakash,2026-04-24,,,Hr
+HD-050,Hemanth,Laptop not starting,Software,High,Closed,Heshritha,2026-04-09,2026-04-10 19:00:00,43.0,Sales
+HD-051,Lavanya Reddy,Printer not working,Hardware,High,Resolved,Remma Sree,2026-10-02,2026-10-02 04:00:00,4.0,Hr
+HD-052,Joyce,Email access problem,Access,Low,Closed,Kumari,2026-11-02,2026-11-03 21:00:00,45.0,Marketing
+HD-053,Joyce,System running slowly,Network,Medium,Resolved,Nandini,2026-04-08,2026-04-08 06:00:00,6.0,Sales
+HD-054,Poojitha,Laptop not starting,Software,High,Resolved,Kumari,2026-02-05,2026-02-06 17:00:00,41.0,It
+HD-055,Charmi,Unable to login to account,Access,Critical,Resolved,Prakash,2026-07-26,2026-07-28 23:00:00,71.0,Marketing
+HD-056,AnkamaRao,Wi-Fi not connecting,Software,High,Resolved,Prakash,2026-10-19,2026-10-21 04:00:00,52.0,Sales
+HD-057,Sai Krishna,Network connectivity issue,Hardware,Critical,Resolved,Prakash,2026-10-24,2026-10-26 12:00:00,60.0,Operations
+HD-058,Poojitha,Application crashing,Software,Low,Resolved,Prakash,2026-02-13,2026-02-15 18:00:00,66.0,Operations
+HD-059,Chandrakala Rao,Software installation required,Network,Low,In Progress,Prakash,2026-06-08,,,Sales
+HD-060,Sai Krishna,System running slowly,Hardware,Critical,Open,Kumari,2026-11-09,,,Sales
+HD-061,Poojitha,Wi-Fi not connecting,Network,Critical,In Progress,Prakash,2026-05-05,,,Finance
+HD-062,AnkamaRao,Unable to login to account,Network,Critical,Closed,Prakash,2026-09-23,2026-09-23 07:00:00,7.0,Sales
+HD-063,Yaswanth Rao,Password reset request,Access,Critical,Resolved,Prakash,2026-09-29,2026-10-01 09:00:00,57.0,Operations
+HD-064,Chandrakala Rao,Printer not working,Access,Medium,Closed,Nandini,2026-09-01,2026-09-02 10:00:00,34.0,Sales
+HD-065,Hemanth,Email access problem,Software,Low,Resolved,Prakash,2026-02-09,2026-02-10 07:00:00,31.0,Finance
+HD-066,Joyce,Unable to login to account,Network,Critical,Closed,Kumari,2026-04-29,2026-04-29 20:00:00,20.0,It
+HD-067,Ojashwini Shetty,Unable to login to account,Access,Critical,Closed,Heshritha,2026-10-05,2026-10-07 06:00:00,54.0,Operations
+HD-068,Ojashwini Shetty,Email access problem,Software,Critical,Closed,Kumari,2026-01-11,2026-01-13 14:00:00,62.0,Marketing
+HD-069,Sai Krishna,Unable to login to account,Software,Critical,In Progress,Kumari,2026-10-07,,,Hr
+HD-070,Joyce,Software installation required,Access,Medium,Resolved,Heshritha,2026-07-19,2026-07-21 04:00:00,52.0,Marketing
+HD-071,Lavanya Reddy,System running slowly,Hardware,Critical,Closed,Prakash,2026-01-14,2026-01-14 04:00:00,4.0,Hr
+HD-072,Chandrakala Rao,Network connectivity issue,Software,High,Closed,Kumari,2026-05-14,2026-05-15 18:00:00,42.0,It
+HD-073,Sai Krishna,Wi-Fi not connecting,Network,High,Resolved,Prakash,2026-08-04,2026-08-04 11:00:00,11.0,Operations
+HD-074,Ojashwini Shetty,Unable to login to account,Hardware,Low,Open,Heshritha,2026-02-05,,,Finance
+HD-075,Sai Krishna,Laptop not starting,Hardware,Critical,In Progress,Nandini,2026-05-03,,,It
+HD-076,Charmi,Printer not working,Network,Low,Open,Nandini,2026-03-27,,,Marketing
+HD-077,Lavanya Reddy,Application crashing,Hardware,Low,Closed,Nandini,2026-07-12,2026-07-13 02:00:00,26.0,Operations
+HD-078,Yaswanth Rao,Wi-Fi not connecting,Software,Critical,Open,Nandini,2026-11-04,,,Hr
+HD-079,Sairam,Network connectivity issue,Network,Critical,Resolved,Nandini,2026-09-17,2026-09-17 02:00:00,2.0,Operations
+HD-080,Sairam,Software installation required,Software,Critical,In Progress,Kumari,2026-08-24,,,Sales
+HD-081,Chandrakala Rao,Laptop not starting,Software,Critical,Resolved,Prakash,2026-10-31,2026-11-01 18:00:00,42.0,Sales
+HD-082,Ojashwini Shetty,Network connectivity issue,Software,Medium,Closed,Kumari,2026-10-19,2026-10-20 20:00:00,44.0,Finance
+HD-083,Hemanth,Application crashing,Software,Low,Resolved,Heshritha,2026-07-01,2026-07-02 20:00:00,44.0,Finance
+HD-084,Joyce,System running slowly,Access,Medium,In Progress,Kumari,2026-02-13,,,Operations
+HD-085,Lavanya Reddy,Printer not working,Hardware,Critical,Closed,Prakash,2026-09-09,2026-09-09 03:00:00,3.0,It
+HD-086,AnkamaRao,Password reset request,Software,Critical,Resolved,Heshritha,2026-10-25,2026-10-27 13:00:00,61.0,It
+HD-087,Hemanth,Printer not working,Hardware,Low,Closed,Prakash,2026-06-30,2026-07-01 11:00:00,35.0,It
+HD-088,Chandrakala Rao,Unable to login to account,Access,High,In Progress,Heshritha,2026-03-03,,,Marketing
+HD-089,Chandrakala Rao,Printer not working,Hardware,High,Resolved,Prakash,2026-11-02,2026-11-02 13:00:00,13.0,It
+HD-090,Hemanth,Wi-Fi not connecting,Network,High,In Progress,Prakash,2026-01-08,,,Operations
+HD-091,Ojashwini Shetty,Application crashing,Software,Critical,Open,Kumari,2026-09-09,,,Sales
+HD-092,Ojashwini Shetty,Printer not working,Access,Low,In Progress,Remma Sree,2026-06-24,,,Sales
+HD-093,Yaswanth Rao,Wi-Fi not connecting,Hardware,Medium,Open,Heshritha,2026-09-09,,,It
+HD-094,Lavanya Reddy,Password reset request,Access,Medium,In Progress,Heshritha,2026-02-13,,,Sales
+HD-095,Yaswanth Rao,System running slowly,Software,Low,Closed,Heshritha,2026-08-19,2026-08-20 15:00:00,39.0,Operations
+HD-096,Poojitha,Unable to login to account,Software,Low,In Progress,Prakash,2026-02-20,,,Finance
+HD-097,Charmi,Wi-Fi not connecting,Access,Critical,Open,Heshritha,2026-03-30,,,Sales
+HD-098,Chandrakala Rao,Printer not working,Software,Critical,Open,Remma Sree,2026-05-30,,,Operations
+HD-099,Sairam,Laptop not starting,Hardware,Medium,Resolved,Nandini,2026-04-30,2026-05-01 02:00:00,26.0,Finance
+HD-100,Charmi,Printer not working,Software,Critical,Open,Remma Sree,2026-02-06,,,Sales
+HD-101,AnkamaRao,Password reset request,Access,Critical,Closed,Remma Sree,2026-06-05,2026-06-06 11:00:00,35.0,Marketing
+HD-102,Yaswanth Rao,Printer not working,Network,Low,Closed,Prakash,2026-01-21,2026-01-22 18:00:00,42.0,Operations
+HD-103,Poojitha,Printer not working,Network,Medium,Open,Kumari,2026-10-22,,,Marketing
+HD-104,Yaswanth Rao,System running slowly,Access,Low,Resolved,Kumari,2026-08-15,2026-08-16 00:00:00,24.0,It
+HD-105,Poojitha,Laptop not starting,Hardware,High,Resolved,Kumari,2026-07-29,2026-07-30 18:00:00,42.0,Operations
+HD-106,AnkamaRao,Wi-Fi not connecting,Access,Low,Resolved,Nandini,2026-09-11,2026-09-13 04:00:00,52.0,It
+HD-107,Sairam,Password reset request,Network,Critical,Open,Kumari,2026-06-15,,,Hr
+HD-108,Poojitha,Network connectivity issue,Network,Medium,Resolved,Nandini,2026-04-07,2026-04-09 16:00:00,64.0,Marketing
+HD-109,Joyce,Network connectivity issue,Network,Low,Resolved,Heshritha,2026-03-09,2026-03-11 09:00:00,57.0,Finance
+HD-110,Ojashwini Shetty,Password reset request,Access,Low,Resolved,Prakash,2026-03-23,2026-03-25 23:00:00,71.0,Hr
+HD-111,Poojitha,Software installation required,Access,High,Open,Heshritha,2026-08-25,,,Operations
+HD-112,Sai Krishna,Unable to login to account,Access,Medium,Closed,Kumari,2026-05-20,2026-05-22 14:00:00,62.0,Finance
+HD-113,Lavanya Reddy,Printer not working,Access,High,In Progress,Heshritha,2026-11-03,,,It
+HD-114,Yaswanth Rao,Application crashing,Access,Medium,Resolved,Kumari,2026-01-02,2026-01-03 15:00:00,39.0,Marketing
+HD-115,AnkamaRao,Password reset request,Access,Critical,Resolved,Nandini,2026-09-05,2026-09-06 19:00:00,43.0,Finance
+HD-116,Sairam,Wi-Fi not connecting,Software,Critical,Closed,Kumari,2026-05-03,2026-05-04 06:00:00,30.0,Sales
+HD-117,Charmi,Password reset request,Software,Low,Closed,Kumari,2026-03-19,2026-03-19 05:00:00,5.0,Hr
+HD-118,Joyce,Software installation required,Access,Medium,Closed,Remma Sree,2026-09-27,2026-09-27 02:00:00,2.0,Sales
+HD-119,Poojitha,Laptop not starting,Software,Critical,Resolved,Nandini,2026-05-16,2026-05-18 03:00:00,51.0,Operations
+HD-120,Yaswanth Rao,Laptop not starting,Hardware,High,Open,Prakash,2026-09-07,,,Operations
